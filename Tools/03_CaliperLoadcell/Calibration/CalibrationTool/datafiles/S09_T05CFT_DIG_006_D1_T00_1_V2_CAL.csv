@@ -1,0 +1,18 @@
+Brake Torque Sensor - Calibration Tool v1.0
+
+Sensitivity: 4340.710232 Nm/V
+
+Linearity95: 1.33% FSO
+
+Calibrated Range: 2.2 Nm to 593.7 Nm
+
+Weighting S1/S2: 1.000
+
+Selected reset window:
+From 0.000 s to 9.110 s
+
+Selected time windows:
+From 31.75s to 37.78s
+From 52.02s to 57.64s
+From 64.08s to 67.78s
+From 71.86s to 76.29s
